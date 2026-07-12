@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+    padding: 0 20px ;
+}
+
+.container {
+    max-width: 500px;
+    width: 100%;
+    background-color: white;
+    margin: 20px auto;
+    padding: 30px;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+}
+
+.container .title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+
+.container .form .input_field{
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.container .form .input_field label{
+    width: 200px;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.container .form .input_field .input{
+    width: 100%;
+    outline: none;
+    border: 1px solid black;
+    font-size: 15px;
+    padding: 8px 10px;
+    border-radius: 3px;
+    transition: all 0.5s ease;
+}
+
+.container .form .input_field .input,
+.container .form .input_field .textarea{
+    width: 100%;
+    outline: none;
+    border: 1px solid black;
+    font-size: 15px;
+    padding: 8px 10px;
+    border-radius: 3px;
+    transition: all 0.5s ease;
+}
+
+.container .form .input_field .textarea{
+    resize: none;
+}
+
+.container .form .input_field .selectbox{
+    position: relative;
+    width: 100%;
+    height: 37px;
+}
+
+.container .form .input_field .selectbox select{
+    -webkit-appearance: none;
+    appearance: none;
+    padding: 8px 10px;
+    width: 100%;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 3px;
+    outline: none;
+}
+
+.container .form .input_field .selectbox:before{
+    content: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border: 8px solid black;
+    pointer-events: none;
+}
+
+.container .form .input_field p{
+    font-size: 15px;
+    color: #757575;
+}
+
+.container .form .input_field .check{
+    width: 15px;
+    height: 15px;
+    position: relative;
+    display: block;
+    cursor: pointer;
+}
+
+.container .form .input_field .btn{
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 25px;
+    border: 0;
+    cursor: pointer;
+    color: white;
+    border-radius: 3px;
+    outline: none;
+    background-color: #2563eb;
+}
+
+.container .form .input_field .btn:hover{
+    background: #4b93ff;
+}
+
+
+/*------- media queries -------- */
+
+@media (max-width: 480px) 
+{
+    .center
+    {
+        width: 88%;
+    }
+}
